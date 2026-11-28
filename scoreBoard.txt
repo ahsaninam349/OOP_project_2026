@@ -1,0 +1,15 @@
+Detective|Result|Credibility|Turns_Left|Culprit|Date
+Dawood|WIN|100|6|Partner 1 - Ms.Ruslana|25-11-26
+Ali|WIN|90|4|Cook - Mr.Enzo|25-11-26
+Saad|LOSE|45|0|Guard - Mr.Lukas|25-11-26
+Hamza|WIN|95|5|Servant - Mr.Toby|26-11-26
+Ahmed|WIN|85|3|PA - Mr.Jad|26-11-26
+Cheena|LOSE|60|0|Child - Ms.Celine|26-11-26
+Usman|WIN|100|7|Partner 2 - Mr.Dmitry|27-11-26
+Bilal|WIN|90|5|Cook - Mr.Enzo|27-11-26
+Saad|WIN|95|6|Guard - Mr.Lukas|27-11-26
+Ali|LOSE|35|0|PA - Mr.Jad|27-11-26
+Cheena|WIN|90|4|Partner 1 - Ms.Ruslana|28-11-26
+Farhan|WIN|95|6|Guard - Mr.Lukas|28-11-26
+Brand|WIN|85|5|PA - Mr.Jad|28-11-26
+Ahsan|WIN|100|6|PA - Mr.Jad|28-11-26juttcheena|LOSE|95|6|Partner 2 - Mr.Dmitry|28-11-26
