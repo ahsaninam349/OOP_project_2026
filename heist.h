@@ -9,7 +9,8 @@
 using namespace std;
 
 // Enums utilize readable names for the player's state, menu, and clue row.
-// The classes utilize these values to keep game decisions clear and consistent.
+
+
 enum WordRow { Word1, Word2 };
 enum GameState { Menu, Playing, Won, Lost, Exit };
 enum MenuChoice { NewGame = 1, ViewLeaderBoard, AboutGame, GameRules, ExitGame };
