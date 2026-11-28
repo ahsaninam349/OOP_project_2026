@@ -4,7 +4,7 @@
 #include <thread>
 #include <chrono>
 #include <iomanip>
-// Small helpers keep console formatting and text cleanup consistent.
+// Small helpers keep the console
 static string trim(const string& text) {
     int a = 0, b = (int)text.length() - 1;
     while (a <= b && (text[a] == ' ' || text[a] == '\t' || text[a] == '\r')) a++;
